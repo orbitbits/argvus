@@ -45,7 +45,7 @@ ARGVUS has its own GitHub organization so that its code, issues and community ha
 |---|---|
 | Development organization | https://github.com/argvus |
 | Main repository | https://github.com/argvus/argvus |
-| Website | https://argvus.github.io |
+| Website | https://argvus.orbitbits.com |
 | Documentation | https://argvus.github.io/docs/introduction/ |
 | Issue tracker | https://github.com/argvus/argvus/issues |
 | Feedback and ideas | https://github.com/argvus/feedback |
